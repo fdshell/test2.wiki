@@ -66,10 +66,11 @@ pdflatex small2e
 evince small2e.pdf
 ```
 et un document doit s'afficher, avec 
-> 1 Simple Text
-> words ....
-> 1.1 A Warning or Two
-> If ...
+
+    1 Simple Text
+    words ....
+    1.1 A Warning or Two
+   If ...
 
 
 
