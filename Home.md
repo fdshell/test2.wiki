@@ -125,10 +125,45 @@ Créer (ou gitcloner) un projet LaTeX.
 
 Cliquer sur "Add Configuration", puis "Add new run configuration", sélectionner "LaTeX".
 
+Dans le dialogue de création de la configuration:
 
+1. Changer Name: pour mettre quelque chose de plus informatif que "untitled"
+1. Sélectionner Compiler: Latexmk
+1. Main file to compile: cliquer à droite sur le petit bouton dossier, choisir le fichier `main.tex` (ou un autre, ça dépendra).
+
+Puis "OK"
+
+On doit pouvoir ensuite compiler le `main.tex` généré quand on a créé le projet, en cliquant sur le bouton Run (le triangle vert). Ça devrait afficher le PDF généré.
+
+Ensuite, pour tester les accents et la bibliographie, ajouter dans le `main.tex`:
+
+```
+\usepackage{url}
+\usepackage[french]{babel}
+\usepackage[utf8]{inputenc}
+```
+et après le `\begin{document}`
+
+```
+Théorème de Mimi~\cite{mimi1}:
+```
+
+et ajouter dans le `main.bib`:
+
+```
+@misc{mimi1,
+  author = "{Mimi}",
+  title = "{Le théorème de Mimi}",
+  howpublished = {\url{http://mimi.org/}}
+}
+```
+
+Avant de compiler, il faut installer un package TeX Live supplémentaire. Dans un terminal:
 
 ```
 tlmgr install babel-french
 ```
+
+Ensuite, ça devrait se compiler et afficher le nouveau PDF.
 
 
