@@ -22,6 +22,8 @@ Ceci va créer un directory `install-tl-20220317`
 
 ## Installation TeX Live
 
+Doc: https://www.tug.org/texlive/quickinstall.html
+
 Il faut lancer l'installeur:
 
 ```
@@ -43,6 +45,8 @@ Il faut ensuite cliquer sur:
 1. Ça prend un certain temps. Une fois fini, Close
 
 ## Post-installation TeX Live
+
+Doc: https://www.tug.org/texlive/quickinstall.html
 
 Il faut mettre à jour le PATH; ajouter la ligne:
 ```
