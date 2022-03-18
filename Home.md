@@ -59,7 +59,7 @@ which pdflatex
 /home/toto/softs/install/texlive/texlive/2021/bin/x86_64-linux/pdflatex
 ```
 
-Ensuite:
+Ensuite, tester la compilation d'un document fourni avec TeX Live:
 ```
 cd /var/tmp
 pdflatex small2e
