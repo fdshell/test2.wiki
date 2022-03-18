@@ -76,6 +76,40 @@ et un document doit s'afficher, avec
     1.1 A Warning or Two
     If ...
 
+## Installation de latexmk
 
+Dans un terminal:
 
+```
+tlmgr install latexmk
+```
+
+(`tlmgr` est l'installeur de package de TeX Live).
+
+puis vérifier:
+
+```
+which latexmk
+```
+
+ça doit afficher quelque chose comme:
+
+```
+/home/toto/softs/install/texlive/texlive/2021/bin/x86_64-linux/latexmk
+```
+
+Essayer:
+
+```
+latexmk --help
+```
+
+ça doit afficher quelque chose comme:
+
+```
+Latexmk 4.77: Automatic LaTeX document generation routine
+
+Usage: latexmk [latexmk_options] [filename ...]
+...
+```
 
