@@ -113,3 +113,22 @@ Usage: latexmk [latexmk_options] [filename ...]
 ...
 ```
 
+## Installation de PyCharm
+
+C'est déjà installé
+
+## Installation et test du plugin PyCharm pour LaTeX
+
+Une fois PyCharm lancé, fermer tous les projets, aller dans l'onglet "Plugins" à gauche, chercher "TeXiFy' et cliquer sur installer pour "TeXiFy IDEA", puis redémarrer PyCharm.
+
+Créer (ou gitcloner) un projet LaTeX.
+
+Cliquer sur "Add Configuration", puis "Add new run configuration", sélectionner "LaTeX".
+
+
+
+```
+tlmgr install babel-french
+```
+
+
