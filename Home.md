@@ -42,7 +42,34 @@ Il faut ensuite cliquer sur:
 1. Install
 1. Ça prend un certain temps. Une fois fini, Close
 
+## Post-installation TeX Live
 
+Il faut mettre à jour le PATH; ajouter la ligne:
+```
+export PATH=$HOME/softs/install/texlive/texlive/2021/bin/x86_64-linux:$PATH
+```
+dans le fichier de démarrage du shell (`~/.zshrc` pour zsh, `~/.bash_aliases` pour bash).
+
+Puis tester dans un nouveau terminal:
+```
+which pdflatex
+```
+ça doit afficher quelque chose comme:
+```
+/home/toto/softs/install/texlive/texlive/2021/bin/x86_64-linux/pdflatex
+```
+
+Ensuite:
+```
+cd /var/tmp
+pdflatex small2e
+evince small2e.pdf
+```
+et un document doit s'afficher, avec 
+> 1 Simple Text
+> words ....
+> 1.1 A Warning or Two
+> If ...
 
 
 
