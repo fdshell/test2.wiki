@@ -31,12 +31,16 @@ cd ~/softs/install/texlive/install-tl-20220318
 
 Normalement, une fenêtre s'affiche, après la fenêtre initiale de sélection du miroir.
 
+Il faut ensuite cliquer sur:
+
 1. Advanced
 1. Selections Scheme: .... Change
 1. basic scheme (plain and latex) puis Ok
 1. Directories... TEXDIR... Change
 1. Browse puis choisir le directory d'installation (`/home/toto/softs/install/texlive`) puis Ok
 1. Portable setup: Toggle 
+1. Install
+1. Ça prend un certain temps. Une fois fini, Close
 
 
 
