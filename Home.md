@@ -129,9 +129,12 @@ Dans le dialogue de création de la configuration:
 
 1. Changer Name: pour mettre quelque chose de plus informatif que "untitled"
 1. Sélectionner Compiler: Latexmk
-1. Main file to compile: cliquer à droite sur le petit bouton dossier, choisir le fichier `main.tex` (ou un autre, ça dépendra).
+1. Main file to compile: cliquer à droite sur le petit bouton dossier, choisir le fichier `main.tex` (ou un autre, ça dépendra).$
+1. Custom compiler arguments: ajouter `-f`
 
 Puis "OK"
+
+![Configuration de compilation](https://user-images.githubusercontent.com/42737333/159232898-5a6154ba-d019-4135-b139-eb9cb6bd9d78.png)
 
 On doit pouvoir ensuite compiler le `main.tex` généré quand on a créé le projet, en cliquant sur le bouton Run (le triangle vert). Ça devrait afficher le PDF généré.
 
@@ -165,5 +168,6 @@ tlmgr install babel-french
 ```
 
 Ensuite, ça devrait se compiler et afficher le nouveau PDF.
+
 
 
