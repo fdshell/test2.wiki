@@ -49,6 +49,7 @@ Il faut ensuite cliquer sur:
 1. Ça prend un certain temps. Une fois fini, Close
 
 ![Screenshot de l'installeur de TeX Live après les changements ci-dessus](https://user-images.githubusercontent.com/42737333/168102415-6e334aea-d699-49b4-ae77-0c66a9674b7b.png)
+Screenshot de l'installeur de TeX Live après les changements ci-dessus
 
 ## Post-installation TeX Live
 
