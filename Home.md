@@ -41,12 +41,14 @@ Il faut ensuite cliquer sur:
 
 1. Advanced
 1. Selections Scheme: .... Change
-1. basic scheme (plain and latex) puis Ok
+1. Schéma complet (absolument tout) puis Ok
 1. Directories... TEXDIR... Change
-1. Browse puis choisir le directory d'installation (`/home/toto/softs/install/texlive`) puis Ok
+1. Cliquer sur Prefix puis choisir le directory d'installation (`/home/toto/softs/install/texlive`) puis Ok
 1. Portable setup: Toggle 
 1. Install
 1. Ça prend un certain temps. Une fois fini, Close
+
+![Screenshot de l'installeur de TeX Live après les changements ci-dessus](https://user-images.githubusercontent.com/42737333/168102415-6e334aea-d699-49b4-ae77-0c66a9674b7b.png)
 
 ## Post-installation TeX Live
 
