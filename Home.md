@@ -18,16 +18,20 @@ cd ~/softs/install/texlive
 tar xvzf ~/softs/downloads/install-tl-unx.tar.gz   # changer le directory où l'archive a été téléchargée
 ```
 
-Ceci va créer un directory `install-tl-20220317`
+Ceci va créer un directory `install-tl-YYYYMMDD`
+
+YYYY: année (par ex. 2022)
+MM: mois (par ex. 03)
+DD: jour (par ex. 17)
 
 ## Installation TeX Live
 
 Doc: https://www.tug.org/texlive/quickinstall.html
 
-Il faut lancer l'installeur:
+Il faut lancer l'installeur (pour YYYYMMDD, voir au- dessus):
 
 ```
-cd ~/softs/install/texlive/install-tl-20220318
+cd ~/softs/install/texlive/install-tl-YYYYMMDD
 ./install-tl -gui
 ```
 
@@ -50,7 +54,7 @@ Doc: https://www.tug.org/texlive/quickinstall.html
 
 Il faut mettre à jour le PATH; ajouter la ligne:
 ```
-export PATH=$HOME/softs/install/texlive/texlive/2021/bin/x86_64-linux:$PATH
+export PATH=$HOME/softs/install/texlive/texlive/2022/bin/x86_64-linux:$PATH
 ```
 dans le fichier de démarrage du shell (`~/.zshrc` pour zsh, `~/.bash_aliases` pour bash).
 
@@ -60,7 +64,7 @@ which pdflatex
 ```
 ça doit afficher quelque chose comme:
 ```
-/home/toto/softs/install/texlive/texlive/2021/bin/x86_64-linux/pdflatex
+/home/toto/softs/install/texlive/texlive/2022/bin/x86_64-linux/pdflatex
 ```
 
 Ensuite, tester la compilation d'un document fourni avec TeX Live:
@@ -95,7 +99,7 @@ which latexmk
 ça doit afficher quelque chose comme:
 
 ```
-/home/toto/softs/install/texlive/texlive/2021/bin/x86_64-linux/latexmk
+/home/toto/softs/install/texlive/texlive/2022/bin/x86_64-linux/latexmk
 ```
 
 Essayer:
