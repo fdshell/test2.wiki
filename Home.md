@@ -40,22 +40,29 @@ Normalement, une fenêtre s'affiche, après la fenêtre initiale de sélection d
 Il faut ensuite cliquer sur:
 
 1. Advanced
-1. Selections Scheme: .... Change
-1. Schéma complet (absolument tout) puis Ok
+1. Selections Scheme: .... Personnaliser
+1. Choisir les collections comme indiqué sur le screenshot plus bas
 1. Directories... TEXDIR... Change
 1. Cliquer sur Prefix puis choisir le directory d'installation (`/home/toto/softs/install/texlive`) puis Ok
 1. Portable setup: Toggle 
+1. Désélectionner "Installer la documentation des macros et polices", ça gagne de la place
 1. Install
 1. Ça prend un certain temps. Une fois fini, Close
 
 Screenshot de l'installeur de TeX Live après les changements ci-dessus:
-![Screenshot de l'installeur de TeX Live après les changements ci-dessus](https://user-images.githubusercontent.com/42737333/168102415-6e334aea-d699-49b4-ae77-0c66a9674b7b.png)
+![Installeur après application des changements](https://user-images.githubusercontent.com/42737333/168557575-02fe5359-3765-4963-b0bb-077e1fcb00d1.png)
+
+ATTENTION: dans la sélection personnalisée, il faut cliquer sur le texte et pas sur le bouton. Pour vérifier que c'est ok, cliquer sur OK, puis recliquer sur Personnaliser, agrandir la fenêtre et vérifier élément par élément ceux qui sont sélectionnés ou pas, jusqu'à obtenir le screenshot ci dessous.
+
+Screenshot de la sélection personnalisée:
+![Sélection personnalisée](https://user-images.githubusercontent.com/42737333/168557374-9d552687-ab2f-45d0-843f-3035111fdcbb.png)
 
 ## Post-installation TeX Live
 
 Doc: https://www.tug.org/texlive/quickinstall.html
 
 Il faut mettre à jour le PATH; ajouter la ligne:
+
 ```
 export PATH=$HOME/softs/install/texlive/texlive/2022/bin/x86_64-linux:$PATH
 ```
