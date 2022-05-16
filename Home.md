@@ -50,7 +50,7 @@ Il faut ensuite cliquer sur:
 1. Ça prend un certain temps. Une fois fini, Close
 
 Screenshot de l'installeur de TeX Live après les changements ci-dessus:
-![Capture d’écran du 2022-05-16 10-54-22](https://user-images.githubusercontent.com/42737333/168557858-0ad2fde4-84cb-4cd3-b592-d8419496dab2.png)
+![Capture d’écran du 2022-05-16 10-55-29](https://user-images.githubusercontent.com/42737333/168557995-e422e685-1ff1-4fc1-998a-34396b50807f.png)
 
 
 ATTENTION: dans la sélection personnalisée, il faut cliquer sur le texte et pas sur le bouton. Pour vérifier que c'est ok, cliquer sur OK, puis recliquer sur Personnaliser, agrandir la fenêtre et vérifier élément par élément ceux qui sont sélectionnés ou pas, jusqu'à obtenir le screenshot ci dessous.
